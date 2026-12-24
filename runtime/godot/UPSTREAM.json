@@ -1,0 +1,415 @@
+{
+  "schema": "wa2.maintained-source-origin.v1",
+  "repository": "https://github.com/dorakyuraduang/whitealbum2-Android.git",
+  "commit": "4fc5a89274d9d0dcfcb2e39ead92353ef1422c4c",
+  "scope": "Apache-2.0 scoped Godot port. Entries describe upstream sources. The corresponding files in this repository include local adaptations.",
+  "files": [
+    {
+      "path": "script/AnimatorMgr.cs",
+      "upstream": {
+        "path": "script/AnimatorMgr.cs",
+        "git_blob_sha1": "a92c335bfa18a363704496be6f8450d02fcb2a4e"
+      }
+    },
+    {
+      "path": "script/BackLogItem.cs",
+      "upstream": {
+        "path": "script/BackLogItem.cs",
+        "git_blob_sha1": "d244eb5345d807c84cc28067a0e6b841205e9fd8",
+        "size": 1153,
+        "sha256": "ae66d46e0e0df63a1f8f115772bfd671a7d0f6e59949adc49365fe3f2e4f9cf3"
+      }
+    },
+    {
+      "path": "script/BackLogMenu.cs",
+      "upstream": {
+        "path": "script/BackLogMenu.cs",
+        "git_blob_sha1": "35317346f52fdc7b5af600f0e96945b9d081b8da",
+        "size": 1878,
+        "sha256": "6af45ecb818e544bf78c45b60a8b94e682a2a7961c6b31dd114a3fb6fcccfcc9"
+      }
+    },
+    {
+      "path": "script/BasePage.cs",
+      "upstream": {
+        "path": "script/BasePage.cs",
+        "git_blob_sha1": "be304989aa8ab83f8de3bffc14e8c7e9266c320c"
+      }
+    },
+    {
+      "path": "script/BgmModeMenu.cs",
+      "upstream": {
+        "path": "script/BgmModeMenu.cs",
+        "git_blob_sha1": "b7d07e1c00511b8f4e96a97cb34af5b018a059a7",
+        "size": 2686,
+        "sha256": "866099391379b98cbf9bd2d3148d4624888e4e7e914a8edf35d6a76e48f7b7f4"
+      }
+    },
+    {
+      "path": "script/BgmPlayer.cs",
+      "upstream": {
+        "path": "script/BgmPlayer.cs",
+        "git_blob_sha1": "3e046c37d7b795eb8304472fae72c621e61a8b1f",
+        "size": 1107,
+        "sha256": "9120efd2604f2689641bebe964dc5f609000833cb03dea6945e35b89558a882f"
+      }
+    },
+    {
+      "path": "script/BmpAnime.cs",
+      "upstream": {
+        "path": "script/BmpAnime.cs",
+        "git_blob_sha1": "9922ef1ab3683d28590271de870ca110a9d170d0",
+        "size": 2767,
+        "sha256": "aada147604dafa538279fb546712f0e00dcdff1b80ec5430aba0e13f373a7cd5"
+      }
+    },
+    {
+      "path": "script/CGModeMenu.cs",
+      "upstream": {
+        "path": "script/CGModeMenu.cs",
+        "git_blob_sha1": "e15ce7543fdc913a980c9f56bdf08950796b4110",
+        "size": 3081,
+        "sha256": "78fc26251ff7e3f7961c012b1b55f9a488c22bf12d3b2dc380fc0e4770d5a1aa"
+      }
+    },
+    {
+      "path": "script/CGViewer.cs",
+      "upstream": {
+        "path": "script/CGViewer.cs",
+        "git_blob_sha1": "9bc307f1ae600353be231902460e025adf30c7ab",
+        "size": 709,
+        "sha256": "cab581e637dc4696e56c0839ae22561ed0dd792d53fbe36617adf24a0e8fb253"
+      }
+    },
+    {
+      "path": "script/DataSlot.cs",
+      "upstream": {
+        "path": "script/DataSlot.cs",
+        "git_blob_sha1": "3fd3aa6f3a3ad6981ad8f16de4adbd34a152404e",
+        "size": 4304,
+        "sha256": "fea6ef8d20436efd90532a1d724cae67421361cdc2a4d7cf6559fba309af0be8"
+      }
+    },
+    {
+      "path": "script/ErrorMessage.cs",
+      "upstream": {
+        "path": "script/ErrorMessage.cs",
+        "git_blob_sha1": "c80cb6daa343d399d5e8be983ca322e40f8a7a17"
+      }
+    },
+    {
+      "path": "script/LoadSaveMenu.cs",
+      "upstream": {
+        "path": "script/LoadSaveMenu.cs",
+        "git_blob_sha1": "839320f8cb6cc9bfe2159887cb1d486b0cd3919d",
+        "size": 6767,
+        "sha256": "798322f708a11c53048a3b7d3a492dfee562407470cc520a607dc19d341c3013"
+      }
+    },
+    {
+      "path": "script/NovelBackLogMenu.cs",
+      "upstream": {
+        "path": "script/NovelBackLogMenu.cs",
+        "git_blob_sha1": "18f8dac5323fd6b4da8b41206ca85996a7324d55"
+      }
+    },
+    {
+      "path": "script/OptionsMenu.cs",
+      "upstream": {
+        "path": "script/OptionsMenu.cs",
+        "git_blob_sha1": "4ba15b2056c96d0fd7c746dfc7eb02ce9d589ad6",
+        "size": 9072,
+        "sha256": "95b83e5adf3b6ea2fade829a278a2357c25cd04bd2d2e788ce7088526c84f400"
+      }
+    },
+    {
+      "path": "script/SceneReplayMenu.cs",
+      "upstream": {
+        "path": "script/SceneReplayMenu.cs",
+        "git_blob_sha1": "d004acf4885b468201c958d332d2d0adea3c6f15",
+        "size": 2335,
+        "sha256": "49b68728e1234b9621ade66c9086c4b0e66b6a797d69e752367c84ab4762b110"
+      }
+    },
+    {
+      "path": "script/SelectMessage.cs",
+      "upstream": {
+        "path": "script/SelectMessage.cs",
+        "git_blob_sha1": "6cc049dbe72d42f6df5dbf351823da76ee6ccb3e"
+      }
+    },
+    {
+      "path": "script/SubtitleMgr.cs",
+      "upstream": {
+        "path": "script/SubtitleMgr.cs",
+        "git_blob_sha1": "5592c21fe6db47e03bc72f73351b8bbe6bbf7e9d"
+      }
+    },
+    {
+      "path": "script/TitleMenu.cs",
+      "upstream": {
+        "path": "script/TitleMenu.cs",
+        "git_blob_sha1": "b0806b1166c25a448931b6d32632ba5052ac73c6",
+        "size": 6191,
+        "sha256": "0e5cf150c10024be342267918d22f803c01f89c035f4b46dcc1beccee485dad5"
+      }
+    },
+    {
+      "path": "script/UICalender.cs",
+      "upstream": {
+        "path": "script/UICalender.cs",
+        "git_blob_sha1": "d8916e27593773508967daa40f49084f98882c16"
+      }
+    },
+    {
+      "path": "script/UIConfirm.cs",
+      "upstream": {
+        "path": "script/UIConfirm.cs",
+        "git_blob_sha1": "ea2ed37cf3479eb4c8dd32c37208e7526b7f3051",
+        "size": 1243,
+        "sha256": "38a755960fb78f4a41a61b83f2618b7332a1f89d8f78907e2ae36dd5a626b0b9"
+      }
+    },
+    {
+      "path": "script/VideoPlayback.cs",
+      "upstream": {
+        "path": "script/VideoPlayback.cs",
+        "git_blob_sha1": "8427651bad32ad3d510186668f53a3668c55038c"
+      }
+    },
+    {
+      "path": "script/VoiceMessageMenu.cs",
+      "upstream": {
+        "path": "script/VoiceMessageMenu.cs",
+        "git_blob_sha1": "30aeadffbb4e4cdee321dd2d4f7dac456060e2fa",
+        "size": 1656,
+        "sha256": "431e7da881264c2ca5399ef5880fc5473358c34ee66016d169aa0abf39461563"
+      }
+    },
+    {
+      "path": "script/Wa2AdvMain.cs",
+      "upstream": {
+        "path": "script/Wa2AdvMain.cs",
+        "git_blob_sha1": "fd6ebd129519053439b2b07261b650ed979f950a",
+        "size": 8873,
+        "sha256": "6eb96722e018e6490c70c91621ffe16b91783caa68de516694233d27a27e7e5b"
+      }
+    },
+    {
+      "path": "script/Wa2Audio.cs",
+      "upstream": {
+        "path": "script/Wa2Audio.cs",
+        "git_blob_sha1": "0758a52aeb35f5d3a15ce557b26a68024473dac5",
+        "size": 1910,
+        "sha256": "36f9536635ec0deca70f65c61a4b6bab079bf76a0c1a648900e34d7b72db4168"
+      }
+    },
+    {
+      "path": "script/Wa2BgmAudio.cs",
+      "upstream": {
+        "path": "script/Wa2BgmAudio.cs",
+        "git_blob_sha1": "1dff7e6350f6a891b002f84719376bc37460e9e4"
+      }
+    },
+    {
+      "path": "script/Wa2Button.cs",
+      "upstream": {
+        "path": "script/Wa2Button.cs",
+        "git_blob_sha1": "425035d95d57b103e671915fcd8b932db366360f"
+      }
+    },
+    {
+      "path": "script/Wa2Decode.cs",
+      "upstream": {
+        "path": "script/Wa2Decode.cs",
+        "git_blob_sha1": "19c9d86e616ddbf067e7898d44f8fa12bda44dd9"
+      }
+    },
+    {
+      "path": "script/Wa2Def.cs",
+      "upstream": {
+        "path": "script/Wa2Def.cs",
+        "git_blob_sha1": "e10f7b0ee839375a866d9c944be1184600cf919f"
+      }
+    },
+    {
+      "path": "script/Wa2Encoding.cs",
+      "upstream": {
+        "path": "script/Wa2Encoding.cs",
+        "git_blob_sha1": "f22ea6691b1ac3a48055647327023962deeb9568"
+      }
+    },
+    {
+      "path": "script/Wa2EngineMain.cs",
+      "upstream": {
+        "path": "script/Wa2EngineMain.cs",
+        "git_blob_sha1": "ce9701adf3ef23de40041503a835852c8fd2b72a",
+        "size": 37912,
+        "sha256": "bd056ecfee6ec58be42e101f3c7921d5efd3b3a6db24389cfa7ce2a7879ddd58"
+      }
+    },
+    {
+      "path": "script/Wa2Func.cs",
+      "upstream": {
+        "path": "script/Wa2Func.cs",
+        "git_blob_sha1": "d2c966c0dcc8ff49c39b7b9781a37514b7396711",
+        "size": 34498,
+        "sha256": "415e38224e331f3225ae0fee990a8de7741e946af3d3a9fd4fbfe7e63f36cefc"
+      }
+    },
+    {
+      "path": "script/Wa2GameSav.cs",
+      "upstream": {
+        "path": "script/Wa2GameSav.cs",
+        "git_blob_sha1": "eb85d7dadb81ed238ece6a2fa8457881c289adaf",
+        "size": 23147,
+        "sha256": "fd1035ac47a45495ec3cbdee9f4a610487b5381efdf09caf06ffbcd1fbf7795d"
+      }
+    },
+    {
+      "path": "script/Wa2Image.cs",
+      "upstream": {
+        "path": "script/Wa2Image.cs",
+        "git_blob_sha1": "6538473d615d16981166e9251ac95433a03ab48d"
+      }
+    },
+    {
+      "path": "script/Wa2Label.cs",
+      "upstream": {
+        "path": "script/Wa2Label.cs",
+        "git_blob_sha1": "5079149d6517e6d4b79c18cdb0b7ffc74620e8d0",
+        "size": 10784,
+        "sha256": "b0147326a7aff369e1c5cf6ff4615c95ee318ee00eba7702c8f7781bed825ac2"
+      }
+    },
+    {
+      "path": "script/Wa2Prefs.cs",
+      "upstream": {
+        "path": "script/Wa2Prefs.cs",
+        "git_blob_sha1": "108710161644ba7ffe7cb8bb9f176344b8b523a5"
+      }
+    },
+    {
+      "path": "script/Wa2Resource.cs",
+      "upstream": {
+        "path": "script/Wa2Resource.cs",
+        "git_blob_sha1": "473e75a9fce3d1750dfd9d96c232aea98fce0114"
+      }
+    },
+    {
+      "path": "script/Wa2Script.cs",
+      "upstream": {
+        "path": "script/Wa2Script.cs",
+        "git_blob_sha1": "ba89a7d4fe595ea2b5a0fd2edf692b111b72447f",
+        "size": 15955,
+        "sha256": "7a512214dae9e6e53a07dd877e32b24cddc2c53234c8817d2c4ce860d9012687"
+      }
+    },
+    {
+      "path": "script/Wa2SeAudio.cs",
+      "upstream": {
+        "path": "script/Wa2SeAudio.cs",
+        "git_blob_sha1": "e80cb2b8dfa313a072af42ecaae06694fe97c921",
+        "size": 715,
+        "sha256": "f563c4fa146f88ff3903c5d812e2d514894e03f35962df8302ce1886842d2eac"
+      }
+    },
+    {
+      "path": "script/Wa2SoundMgr.cs",
+      "upstream": {
+        "path": "script/Wa2SoundMgr.cs",
+        "git_blob_sha1": "ca66e9148d44d75a6d5ceaa35e7289944f564506",
+        "size": 6088,
+        "sha256": "380c22545540500264d22f3e1d75f3c8e34c78bb5aa2b4d19ec164114bd04b47"
+      }
+    },
+    {
+      "path": "script/Wa2Sprite.cs",
+      "upstream": {
+        "path": "script/Wa2Sprite.cs",
+        "git_blob_sha1": "bae8796cd695e976a29b0a083a013154b75e3109"
+      }
+    },
+    {
+      "path": "script/Wa2Timer.cs",
+      "upstream": {
+        "path": "script/Wa2Timer.cs",
+        "git_blob_sha1": "d8ce0db92ef7a14528c95ed6743ef702a5233e8b"
+      }
+    },
+    {
+      "path": "script/Wa2UiMgr.cs",
+      "upstream": {
+        "path": "script/Wa2UiMgr.cs",
+        "git_blob_sha1": "2e9f3e865c9a1160a63aca3fc1a8e92655022b96"
+      }
+    },
+    {
+      "path": "script/Wa2Viewport.cs",
+      "upstream": {
+        "path": "script/Wa2Viewport.cs",
+        "git_blob_sha1": "363c2fece320e88ac87614129e5a24ea37a931c6"
+      }
+    },
+    {
+      "path": "script/Wa2VoiceAudio.cs",
+      "upstream": {
+        "path": "script/Wa2VoiceAudio.cs",
+        "git_blob_sha1": "c785e2f053de37e21aa1760d36a6c2cfe63b5b89"
+      }
+    },
+    {
+      "path": "shader/bg_mask.gdshader",
+      "upstream": {
+        "path": "shader/bg_mask.gdshader",
+        "git_blob_sha1": "0b2acf567af7783b5a376ce0bac7d71ad9828e39"
+      }
+    },
+    {
+      "path": "shader/bmp_add.gdshader",
+      "upstream": {
+        "path": "shader/bmp_add.gdshader",
+        "git_blob_sha1": "5b8b09ee72ab9a78e3de8627396604b0a4f3985b"
+      }
+    },
+    {
+      "path": "shader/bmp_mix.gdshader",
+      "upstream": {
+        "path": "shader/bmp_mix.gdshader",
+        "git_blob_sha1": "5a5e8678832d9c41bd0f217ba1be06bf164e6065"
+      }
+    },
+    {
+      "path": "shader/mask.gdshader",
+      "upstream": {
+        "path": "shader/mask.gdshader",
+        "git_blob_sha1": "e2df6007597950f28e8e431dda06284fd09ec566"
+      }
+    },
+    {
+      "path": "shader/native_title_mode3.gdshader",
+      "upstream": {
+        "path": "shader/weather_mode3.gdshader",
+        "git_blob_sha1": "74901406e1c8001bf680b973ebbce44a2a3551a6",
+        "size": 5906,
+        "sha256": "676d1cd88b56806deadebe0a3d764293468e9b4aedced6f505b90c5b14465091"
+      }
+    },
+    {
+      "path": "shader/weather_mode3.gdshader",
+      "upstream": {
+        "path": "shader/weather_mode3.gdshader",
+        "git_blob_sha1": "74901406e1c8001bf680b973ebbce44a2a3551a6",
+        "size": 5906,
+        "sha256": "676d1cd88b56806deadebe0a3d764293468e9b4aedced6f505b90c5b14465091"
+      }
+    },
+    {
+      "path": "wa2.csproj",
+      "upstream": {
+        "path": "wa2.csproj",
+        "git_blob_sha1": "7f86c299cc7f4ebe4da878dcd499b27c667e9652"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{
+  "enabled_classes": ["AudioStream", "AudioStreamPlayback", "AudioServer", "AudioFrame", "OS", "Node", "AudioStreamPlayer"]
+}

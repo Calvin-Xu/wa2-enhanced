@@ -1,0 +1,9 @@
+import os
+from SCons.Script import ARGUMENTS, Default, Dir, SConscript
+
+cpp = ARGUMENTS.pop('godot_cpp_dir')
+ARGUMENTS['build_profile'] = os.path.join(Dir('#').abspath, 'profile.json')
+env = SConscript(os.path.join(cpp, 'SConstruct'))
+env.Append(CXXFLAGS=['-std=c++17'])
+library = env.SharedLibrary('bin/wa2_intro_loop_rate', source=['intro_loop_rate.cpp'])
+Default(library)

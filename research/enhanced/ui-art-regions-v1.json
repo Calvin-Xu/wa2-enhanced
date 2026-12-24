@@ -1,0 +1,9899 @@
+{
+  "schema": "wa2.enhanced-ui-art-regions.v1",
+  "crop_policy": "original-rgba-crop-before-inference",
+  "notes": [
+    "Public metadata only; immutable installed sources are never modified.",
+    "Runtime may request any bounded crop on these exact named/size-qualified visible-art resources.",
+    "Offline regions enumerate scene/source-owned cells; no atlas-wide inference is substituted for a cell.",
+    "Font atlases, date/slot/month glyph sheets, masks, lookup tables, movies and unclassified resources are excluded.",
+    "Baked lettering remains eligible except primary T0100 title labels when vector text is selected.",
+    "Small source crops are allowed: worker receives independent RGBA and supplies its established alpha-zero extension.",
+    "Options normal pages use one whole image; hover/selected crops are page-specific, preserving distinct states without padded duplicate cells.",
+    "Whole-image and thumbnail resources have one offline job, matching runtime full-image canonicalization.",
+    "sys_00011 toolbar hints, quick-preview headers/panels, strip and indicators enumerate the exact maintained Wa2AdvMain rectangles for Base and Special; earlier wait-marker rectangles remain canonical."
+  ],
+  "excluded_fonts": [
+    "page_01.tga",
+    "page_02.tga",
+    "sys_01013.tga",
+    "sys_01015.tga"
+  ],
+  "scene_sources": {
+    "local/phase1/godot-reuse-direct/scene/AdvMain.tscn": "e638b50e63df74c7a20e58f27e61e38d1bd83b4305b96e59311b78e282acd72a",
+    "local/phase1/godot-reuse-direct/scene/BackLog.tscn": "d7cb76dddfd000839a9138ff04474fc942747eb93187fa0820e514cbe3a787ab",
+    "local/phase1/godot-reuse-direct/scene/BasePage.tscn": "694675fcd19b41c80aa27c5f62976f6906da1078050606d2d0c27c9c204ae3cc",
+    "local/phase1/godot-reuse-direct/scene/BgmModeMenu.tscn": "caac0836b355a1e7f3b71ee93c055301ac534a87b164f3ff90a42d83755c3091",
+    "local/phase1/godot-reuse-direct/scene/CGModeMenu.tscn": "8eefb993e4c6749c4d6739807fba57ded8aa602c846a44f9d831838d6ed8b73c",
+    "local/phase1/godot-reuse-direct/scene/Calender.tscn": "d4a99caf5b6a67fa71806209f3144cf3941a004e8e5baff506c18e98e5d094bf",
+    "local/phase1/godot-reuse-direct/scene/LoadSaveMenu.tscn": "b59db34a46f1a2de56ca6921d93859c262d28efbea81c051fee14eb7f9430a00",
+    "local/phase1/godot-reuse-direct/scene/NovelBackLogMenu.tscn": "c28eb784fb8a2e60a0f8432d2f240513c4b2c106adf0cc9dcd2d6b088c4169ec",
+    "local/phase1/godot-reuse-direct/scene/OptionsMenu.tscn": "f6cea0f64578fe1db28228e80eac5703552ab4c170854ec698ecd9a20d6da9d6",
+    "local/phase1/godot-reuse-direct/scene/SceneReplayMenu.tscn": "3150d2fe6e2ade6b2f51b51aa84a681e4cef9d7fb26520a98186c1c4ec8ead24",
+    "local/phase1/godot-reuse-direct/scene/UIConfirm.tscn": "a4f5ba26df6c4afd74cadae5b40acb34db98a01b65df36ba88b3f11dfcd9dcc4",
+    "local/phase1/godot-reuse-direct/scene/VoiceMessage.tscn": "b187d9eabfcf8fa5f0700f2fa08db9466e390886405d282b7ff6283ed5595070",
+    "local/phase1/godot-reuse-direct/scene/back_log_item.tscn": "ffe56f668b21dffe58756d6162a1cdf8dfdbb16bd37cd64704751c21dc99ed30",
+    "local/phase1/godot-reuse-direct/scene/bgm_player.tscn": "4bcb708cc32975c67c5a49334e07180e50cf1182c5691bf5ad695b9285fa4de5",
+    "local/phase1/godot-reuse-direct/scene/data_slot.tscn": "de30216b6e79c7f5594b31de862e51cc416913d318d3ebc281ee37467313ecc4",
+    "local/phase1/godot-reuse-direct/scene/menu_button.tscn": "dc4daa335a99bd5bdebf6e19f584524318f6b24b33011832e793c411042585e9",
+    "local/phase1/godot-reuse-direct/scene/select_message.tscn": "9a339c43758f22131c9dd355388a5eff3c7107d47823baeb6a5307ab320bc173",
+    "local/phase1/godot-reuse-direct/scene/title_menu.tscn": "0fdd9d73eb1bd6d0a887ea9235aa608429c2ef6b9602c2effb9f28f42e5368bb",
+    "local/phase1/godot-reuse-direct/scene/wa2_ani.tscn": "7f8bae2b8dad598916c852056dc93ddc32949fb13f751079e107e7b58205c7a8"
+  },
+  "assets": [
+    {
+      "name": "bg_voicedrama.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          720
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_00000.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1248,
+        208
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1248,
+          208
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_00001.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1248,
+        208
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1248,
+          208
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_00010.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        360,
+        120
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          40,
+          40
+        ],
+        [
+          0,
+          40,
+          40,
+          40
+        ],
+        [
+          0,
+          80,
+          40,
+          40
+        ],
+        [
+          40,
+          0,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          80,
+          40,
+          40
+        ],
+        [
+          80,
+          0,
+          40,
+          40
+        ],
+        [
+          80,
+          40,
+          40,
+          40
+        ],
+        [
+          80,
+          80,
+          40,
+          40
+        ],
+        [
+          120,
+          0,
+          40,
+          40
+        ],
+        [
+          120,
+          40,
+          40,
+          40
+        ],
+        [
+          120,
+          80,
+          40,
+          40
+        ],
+        [
+          160,
+          0,
+          40,
+          40
+        ],
+        [
+          160,
+          40,
+          40,
+          40
+        ],
+        [
+          160,
+          80,
+          40,
+          40
+        ],
+        [
+          200,
+          0,
+          40,
+          40
+        ],
+        [
+          200,
+          40,
+          40,
+          40
+        ],
+        [
+          200,
+          80,
+          40,
+          40
+        ],
+        [
+          240,
+          0,
+          40,
+          40
+        ],
+        [
+          240,
+          40,
+          40,
+          40
+        ],
+        [
+          240,
+          80,
+          40,
+          40
+        ],
+        [
+          280,
+          0,
+          40,
+          40
+        ],
+        [
+          280,
+          40,
+          40,
+          40
+        ],
+        [
+          280,
+          80,
+          40,
+          40
+        ],
+        [
+          320,
+          0,
+          40,
+          40
+        ],
+        [
+          320,
+          40,
+          40,
+          40
+        ],
+        [
+          320,
+          80,
+          40,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_00011.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        408,
+        288
+      ],
+      "regions": [
+        [
+          204,
+          64,
+          32,
+          32
+        ],
+        [
+          212,
+          64,
+          32,
+          32
+        ],
+        [
+          248,
+          64,
+          32,
+          32
+        ],
+        [
+          288,
+          64,
+          32,
+          32
+        ],
+        [
+          0,
+          0,
+          208,
+          16
+        ],
+        [
+          0,
+          16,
+          208,
+          16
+        ],
+        [
+          0,
+          32,
+          208,
+          16
+        ],
+        [
+          0,
+          48,
+          208,
+          16
+        ],
+        [
+          0,
+          64,
+          208,
+          16
+        ],
+        [
+          0,
+          80,
+          208,
+          16
+        ],
+        [
+          0,
+          96,
+          208,
+          16
+        ],
+        [
+          0,
+          112,
+          208,
+          16
+        ],
+        [
+          0,
+          128,
+          208,
+          16
+        ],
+        [
+          0,
+          144,
+          208,
+          16
+        ],
+        [
+          0,
+          160,
+          208,
+          16
+        ],
+        [
+          208,
+          0,
+          88,
+          32
+        ],
+        [
+          208,
+          32,
+          88,
+          32
+        ],
+        [
+          0,
+          176,
+          320,
+          56
+        ],
+        [
+          0,
+          232,
+          320,
+          56
+        ],
+        [
+          208,
+          104,
+          120,
+          48
+        ],
+        [
+          208,
+          64,
+          40,
+          40
+        ],
+        [
+          248,
+          64,
+          40,
+          40
+        ],
+        [
+          288,
+          64,
+          40,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_00012.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        208,
+        176
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          208,
+          176
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_00013.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        48
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          48
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_00014.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        88,
+        64
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          88,
+          64
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_00015.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        320,
+        112
+      ],
+      "regions": [],
+      "allow_runtime_crop": true,
+      "kind": "atlas",
+      "offline_layout": "runtime-crops-only"
+    },
+    {
+      "name": "sys_00019.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        140,
+        16
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          140,
+          16
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_00030.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        96,
+        640
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          32,
+          48
+        ],
+        [
+          0,
+          48,
+          32,
+          544
+        ],
+        [
+          0,
+          592,
+          32,
+          48
+        ],
+        [
+          32,
+          0,
+          32,
+          48
+        ],
+        [
+          32,
+          592,
+          32,
+          48
+        ],
+        [
+          64,
+          0,
+          32,
+          48
+        ],
+        [
+          64,
+          48,
+          16,
+          88
+        ],
+        [
+          64,
+          592,
+          32,
+          48
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_00031.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        28,
+        84
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          28,
+          28
+        ],
+        [
+          0,
+          28,
+          28,
+          28
+        ],
+        [
+          0,
+          56,
+          28,
+          28
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_00032.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        40
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_00033.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        64,
+        672
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          64,
+          672
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_00100.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        544,
+        216
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          544,
+          216
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_00101.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        320,
+        120
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          160,
+          40
+        ],
+        [
+          0,
+          40,
+          160,
+          40
+        ],
+        [
+          0,
+          80,
+          160,
+          40
+        ],
+        [
+          160,
+          0,
+          160,
+          40
+        ],
+        [
+          160,
+          40,
+          160,
+          40
+        ],
+        [
+          160,
+          80,
+          160,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_00110.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        480,
+        112
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          480,
+          112
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_00200.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        784,
+        216
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          784,
+          72
+        ],
+        [
+          0,
+          72,
+          784,
+          72
+        ],
+        [
+          0,
+          144,
+          784,
+          72
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_00300.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        264,
+        1008
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          264,
+          16
+        ],
+        [
+          0,
+          16,
+          264,
+          16
+        ],
+        [
+          0,
+          32,
+          264,
+          16
+        ],
+        [
+          0,
+          48,
+          264,
+          16
+        ],
+        [
+          0,
+          64,
+          264,
+          16
+        ],
+        [
+          0,
+          80,
+          264,
+          16
+        ],
+        [
+          0,
+          96,
+          264,
+          16
+        ],
+        [
+          0,
+          112,
+          264,
+          16
+        ],
+        [
+          0,
+          128,
+          264,
+          16
+        ],
+        [
+          0,
+          144,
+          264,
+          16
+        ],
+        [
+          0,
+          160,
+          264,
+          16
+        ],
+        [
+          0,
+          176,
+          264,
+          16
+        ],
+        [
+          0,
+          192,
+          264,
+          16
+        ],
+        [
+          0,
+          208,
+          264,
+          16
+        ],
+        [
+          0,
+          224,
+          264,
+          16
+        ],
+        [
+          0,
+          240,
+          264,
+          16
+        ],
+        [
+          0,
+          256,
+          264,
+          16
+        ],
+        [
+          0,
+          272,
+          264,
+          16
+        ],
+        [
+          0,
+          288,
+          264,
+          16
+        ],
+        [
+          0,
+          304,
+          264,
+          16
+        ],
+        [
+          0,
+          320,
+          264,
+          16
+        ],
+        [
+          0,
+          336,
+          264,
+          16
+        ],
+        [
+          0,
+          352,
+          264,
+          16
+        ],
+        [
+          0,
+          368,
+          264,
+          16
+        ],
+        [
+          0,
+          384,
+          264,
+          16
+        ],
+        [
+          0,
+          400,
+          264,
+          16
+        ],
+        [
+          0,
+          416,
+          264,
+          16
+        ],
+        [
+          0,
+          432,
+          264,
+          16
+        ],
+        [
+          0,
+          448,
+          264,
+          16
+        ],
+        [
+          0,
+          464,
+          264,
+          16
+        ],
+        [
+          0,
+          480,
+          264,
+          16
+        ],
+        [
+          0,
+          496,
+          264,
+          16
+        ],
+        [
+          0,
+          512,
+          264,
+          16
+        ],
+        [
+          0,
+          528,
+          264,
+          16
+        ],
+        [
+          0,
+          544,
+          264,
+          16
+        ],
+        [
+          0,
+          560,
+          264,
+          16
+        ],
+        [
+          0,
+          576,
+          264,
+          16
+        ],
+        [
+          0,
+          592,
+          264,
+          16
+        ],
+        [
+          0,
+          608,
+          264,
+          16
+        ],
+        [
+          0,
+          624,
+          264,
+          16
+        ],
+        [
+          0,
+          640,
+          264,
+          16
+        ],
+        [
+          0,
+          656,
+          264,
+          16
+        ],
+        [
+          0,
+          672,
+          264,
+          16
+        ],
+        [
+          0,
+          688,
+          264,
+          16
+        ],
+        [
+          0,
+          704,
+          264,
+          16
+        ],
+        [
+          0,
+          720,
+          264,
+          16
+        ],
+        [
+          0,
+          736,
+          264,
+          16
+        ],
+        [
+          0,
+          752,
+          264,
+          16
+        ],
+        [
+          0,
+          768,
+          264,
+          16
+        ],
+        [
+          0,
+          784,
+          264,
+          16
+        ],
+        [
+          0,
+          800,
+          264,
+          16
+        ],
+        [
+          0,
+          816,
+          264,
+          16
+        ],
+        [
+          0,
+          832,
+          264,
+          16
+        ],
+        [
+          0,
+          848,
+          264,
+          16
+        ],
+        [
+          0,
+          864,
+          264,
+          16
+        ],
+        [
+          0,
+          880,
+          264,
+          16
+        ],
+        [
+          0,
+          896,
+          264,
+          16
+        ],
+        [
+          0,
+          912,
+          264,
+          16
+        ],
+        [
+          0,
+          928,
+          264,
+          16
+        ],
+        [
+          0,
+          944,
+          264,
+          16
+        ],
+        [
+          0,
+          960,
+          264,
+          16
+        ],
+        [
+          0,
+          976,
+          264,
+          16
+        ],
+        [
+          0,
+          992,
+          264,
+          16
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_00301.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        192,
+        8
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          192,
+          8
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_01000.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        40
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_01010.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1264,
+        192
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          632,
+          96
+        ],
+        [
+          0,
+          96,
+          632,
+          96
+        ],
+        [
+          632,
+          0,
+          632,
+          96
+        ],
+        [
+          632,
+          96,
+          632,
+          96
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_01011.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        632,
+        96
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          632,
+          96
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_01014.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        160,
+        20
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          160,
+          20
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_01016.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        248,
+        384
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          248,
+          24
+        ],
+        [
+          0,
+          24,
+          248,
+          24
+        ],
+        [
+          0,
+          48,
+          248,
+          24
+        ],
+        [
+          0,
+          72,
+          248,
+          24
+        ],
+        [
+          0,
+          96,
+          248,
+          24
+        ],
+        [
+          0,
+          120,
+          248,
+          24
+        ],
+        [
+          0,
+          144,
+          248,
+          24
+        ],
+        [
+          0,
+          168,
+          248,
+          24
+        ],
+        [
+          0,
+          192,
+          248,
+          24
+        ],
+        [
+          0,
+          216,
+          248,
+          24
+        ],
+        [
+          0,
+          240,
+          248,
+          24
+        ],
+        [
+          0,
+          264,
+          248,
+          24
+        ],
+        [
+          0,
+          288,
+          248,
+          24
+        ],
+        [
+          0,
+          312,
+          248,
+          24
+        ],
+        [
+          0,
+          336,
+          248,
+          24
+        ],
+        [
+          0,
+          360,
+          248,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_01016.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        248,
+        888
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          248,
+          24
+        ],
+        [
+          0,
+          24,
+          248,
+          24
+        ],
+        [
+          0,
+          48,
+          248,
+          24
+        ],
+        [
+          0,
+          72,
+          248,
+          24
+        ],
+        [
+          0,
+          96,
+          248,
+          24
+        ],
+        [
+          0,
+          120,
+          248,
+          24
+        ],
+        [
+          0,
+          144,
+          248,
+          24
+        ],
+        [
+          0,
+          168,
+          248,
+          24
+        ],
+        [
+          0,
+          192,
+          248,
+          24
+        ],
+        [
+          0,
+          216,
+          248,
+          24
+        ],
+        [
+          0,
+          240,
+          248,
+          24
+        ],
+        [
+          0,
+          264,
+          248,
+          24
+        ],
+        [
+          0,
+          288,
+          248,
+          24
+        ],
+        [
+          0,
+          312,
+          248,
+          24
+        ],
+        [
+          0,
+          336,
+          248,
+          24
+        ],
+        [
+          0,
+          360,
+          248,
+          24
+        ],
+        [
+          0,
+          384,
+          248,
+          24
+        ],
+        [
+          0,
+          408,
+          248,
+          24
+        ],
+        [
+          0,
+          432,
+          248,
+          24
+        ],
+        [
+          0,
+          456,
+          248,
+          24
+        ],
+        [
+          0,
+          480,
+          248,
+          24
+        ],
+        [
+          0,
+          504,
+          248,
+          24
+        ],
+        [
+          0,
+          528,
+          248,
+          24
+        ],
+        [
+          0,
+          552,
+          248,
+          24
+        ],
+        [
+          0,
+          576,
+          248,
+          24
+        ],
+        [
+          0,
+          600,
+          248,
+          24
+        ],
+        [
+          0,
+          624,
+          248,
+          24
+        ],
+        [
+          0,
+          648,
+          248,
+          24
+        ],
+        [
+          0,
+          672,
+          248,
+          24
+        ],
+        [
+          0,
+          696,
+          248,
+          24
+        ],
+        [
+          0,
+          720,
+          248,
+          24
+        ],
+        [
+          0,
+          744,
+          248,
+          24
+        ],
+        [
+          0,
+          768,
+          248,
+          24
+        ],
+        [
+          0,
+          792,
+          248,
+          24
+        ],
+        [
+          0,
+          816,
+          248,
+          24
+        ],
+        [
+          0,
+          840,
+          248,
+          24
+        ],
+        [
+          0,
+          864,
+          248,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_01020.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        840,
+        96
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          84,
+          32
+        ],
+        [
+          0,
+          0,
+          840,
+          48
+        ],
+        [
+          0,
+          32,
+          84,
+          32
+        ],
+        [
+          0,
+          48,
+          840,
+          48
+        ],
+        [
+          0,
+          64,
+          84,
+          32
+        ],
+        [
+          84,
+          0,
+          84,
+          32
+        ],
+        [
+          84,
+          32,
+          84,
+          32
+        ],
+        [
+          84,
+          64,
+          84,
+          32
+        ],
+        [
+          168,
+          0,
+          84,
+          32
+        ],
+        [
+          168,
+          32,
+          84,
+          32
+        ],
+        [
+          168,
+          64,
+          84,
+          32
+        ],
+        [
+          252,
+          0,
+          84,
+          32
+        ],
+        [
+          252,
+          32,
+          84,
+          32
+        ],
+        [
+          252,
+          64,
+          84,
+          32
+        ],
+        [
+          336,
+          0,
+          84,
+          32
+        ],
+        [
+          336,
+          32,
+          84,
+          32
+        ],
+        [
+          336,
+          64,
+          84,
+          32
+        ],
+        [
+          420,
+          0,
+          84,
+          32
+        ],
+        [
+          420,
+          32,
+          84,
+          32
+        ],
+        [
+          420,
+          64,
+          84,
+          32
+        ],
+        [
+          504,
+          0,
+          84,
+          32
+        ],
+        [
+          504,
+          32,
+          84,
+          32
+        ],
+        [
+          504,
+          64,
+          84,
+          32
+        ],
+        [
+          588,
+          0,
+          84,
+          32
+        ],
+        [
+          588,
+          32,
+          84,
+          32
+        ],
+        [
+          588,
+          64,
+          84,
+          32
+        ],
+        [
+          672,
+          0,
+          84,
+          32
+        ],
+        [
+          672,
+          32,
+          84,
+          32
+        ],
+        [
+          672,
+          64,
+          84,
+          32
+        ],
+        [
+          756,
+          0,
+          84,
+          32
+        ],
+        [
+          756,
+          32,
+          84,
+          32
+        ],
+        [
+          756,
+          64,
+          84,
+          32
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_01021.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        640,
+        96
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          64,
+          32
+        ],
+        [
+          0,
+          32,
+          64,
+          32
+        ],
+        [
+          0,
+          64,
+          64,
+          32
+        ],
+        [
+          64,
+          0,
+          64,
+          32
+        ],
+        [
+          64,
+          32,
+          64,
+          32
+        ],
+        [
+          64,
+          64,
+          64,
+          32
+        ],
+        [
+          128,
+          0,
+          64,
+          32
+        ],
+        [
+          128,
+          32,
+          64,
+          32
+        ],
+        [
+          128,
+          64,
+          64,
+          32
+        ],
+        [
+          192,
+          0,
+          64,
+          32
+        ],
+        [
+          192,
+          32,
+          64,
+          32
+        ],
+        [
+          192,
+          64,
+          64,
+          32
+        ],
+        [
+          256,
+          0,
+          64,
+          32
+        ],
+        [
+          256,
+          32,
+          64,
+          32
+        ],
+        [
+          256,
+          64,
+          64,
+          32
+        ],
+        [
+          320,
+          0,
+          64,
+          32
+        ],
+        [
+          320,
+          32,
+          64,
+          32
+        ],
+        [
+          320,
+          64,
+          64,
+          32
+        ],
+        [
+          384,
+          0,
+          64,
+          32
+        ],
+        [
+          384,
+          32,
+          64,
+          32
+        ],
+        [
+          384,
+          64,
+          64,
+          32
+        ],
+        [
+          448,
+          0,
+          64,
+          32
+        ],
+        [
+          448,
+          32,
+          64,
+          32
+        ],
+        [
+          448,
+          64,
+          64,
+          32
+        ],
+        [
+          512,
+          0,
+          64,
+          32
+        ],
+        [
+          512,
+          32,
+          64,
+          32
+        ],
+        [
+          512,
+          64,
+          64,
+          32
+        ],
+        [
+          576,
+          0,
+          64,
+          32
+        ],
+        [
+          576,
+          32,
+          64,
+          32
+        ],
+        [
+          576,
+          64,
+          64,
+          32
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_01022.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        432,
+        128
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          48,
+          64
+        ],
+        [
+          0,
+          64,
+          48,
+          64
+        ],
+        [
+          48,
+          0,
+          48,
+          64
+        ],
+        [
+          48,
+          64,
+          48,
+          64
+        ],
+        [
+          96,
+          0,
+          48,
+          64
+        ],
+        [
+          96,
+          64,
+          48,
+          64
+        ],
+        [
+          144,
+          0,
+          288,
+          40
+        ],
+        [
+          144,
+          40,
+          288,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_02000.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        40
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_02011.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        632,
+        96
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          632,
+          96
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_02030.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        320,
+        56
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          320,
+          56
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_02031.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        112,
+        16
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          112,
+          16
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_02050.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        432,
+        312
+      ],
+      "regions": [],
+      "allow_runtime_crop": true,
+      "kind": "atlas",
+      "offline_layout": "runtime-crops-only"
+    },
+    {
+      "name": "sys_03000.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        36
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          36
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_03010.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        756,
+        96
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          756,
+          48
+        ],
+        [
+          0,
+          48,
+          756,
+          48
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_03011.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        576,
+        96
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          192,
+          32
+        ],
+        [
+          0,
+          32,
+          192,
+          32
+        ],
+        [
+          0,
+          64,
+          192,
+          32
+        ],
+        [
+          192,
+          0,
+          192,
+          32
+        ],
+        [
+          192,
+          32,
+          192,
+          32
+        ],
+        [
+          192,
+          64,
+          192,
+          32
+        ],
+        [
+          384,
+          0,
+          192,
+          32
+        ],
+        [
+          384,
+          32,
+          192,
+          32
+        ],
+        [
+          384,
+          64,
+          192,
+          32
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_03020.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        432,
+        128
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          48,
+          64
+        ],
+        [
+          0,
+          64,
+          48,
+          60
+        ],
+        [
+          0,
+          64,
+          48,
+          64
+        ],
+        [
+          48,
+          0,
+          48,
+          64
+        ],
+        [
+          48,
+          64,
+          48,
+          64
+        ],
+        [
+          96,
+          0,
+          48,
+          64
+        ],
+        [
+          96,
+          64,
+          48,
+          64
+        ],
+        [
+          144,
+          0,
+          288,
+          40
+        ],
+        [
+          144,
+          40,
+          288,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_03030.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        208,
+        72
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          208,
+          24
+        ],
+        [
+          0,
+          24,
+          208,
+          24
+        ],
+        [
+          0,
+          48,
+          208,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_03040.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        944,
+        216
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          944,
+          24
+        ],
+        [
+          0,
+          24,
+          944,
+          24
+        ],
+        [
+          0,
+          48,
+          944,
+          24
+        ],
+        [
+          0,
+          72,
+          944,
+          24
+        ],
+        [
+          0,
+          96,
+          944,
+          24
+        ],
+        [
+          0,
+          120,
+          944,
+          24
+        ],
+        [
+          0,
+          144,
+          944,
+          24
+        ],
+        [
+          0,
+          168,
+          944,
+          24
+        ],
+        [
+          0,
+          192,
+          944,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_03041.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        944,
+        120
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          944,
+          24
+        ],
+        [
+          0,
+          24,
+          944,
+          24
+        ],
+        [
+          0,
+          48,
+          944,
+          24
+        ],
+        [
+          0,
+          72,
+          944,
+          24
+        ],
+        [
+          0,
+          96,
+          944,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_03042.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        944,
+        24
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          944,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_03100.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1024,
+        464
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1024,
+          464
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_03101.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1024,
+        464
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1024,
+          464
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_03102.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1024,
+        464
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1024,
+          464
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_03200.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1024,
+        464
+      ],
+      "regions": [
+        [
+          456,
+          77,
+          128,
+          37
+        ],
+        [
+          456,
+          116,
+          256,
+          38
+        ],
+        [
+          458,
+          14,
+          252,
+          36
+        ],
+        [
+          458,
+          222,
+          256,
+          36
+        ],
+        [
+          482,
+          158,
+          52,
+          36
+        ],
+        [
+          482,
+          262,
+          52,
+          36
+        ],
+        [
+          482,
+          302,
+          52,
+          36
+        ],
+        [
+          482,
+          342,
+          52,
+          36
+        ],
+        [
+          482,
+          382,
+          52,
+          36
+        ],
+        [
+          545,
+          161,
+          334,
+          18
+        ],
+        [
+          545,
+          265,
+          334,
+          18
+        ],
+        [
+          545,
+          305,
+          334,
+          18
+        ],
+        [
+          545,
+          345,
+          334,
+          18
+        ],
+        [
+          545,
+          385,
+          334,
+          18
+        ],
+        [
+          584,
+          78,
+          128,
+          36
+        ],
+        [
+          711,
+          116,
+          256,
+          38
+        ],
+        [
+          712,
+          78,
+          128,
+          37
+        ],
+        [
+          714,
+          14,
+          252,
+          36
+        ],
+        [
+          714,
+          222,
+          252,
+          36
+        ],
+        [
+          840,
+          78,
+          128,
+          36
+        ],
+        [
+          890,
+          158,
+          52,
+          36
+        ],
+        [
+          890,
+          262,
+          52,
+          36
+        ],
+        [
+          890,
+          302,
+          52,
+          36
+        ],
+        [
+          890,
+          342,
+          52,
+          36
+        ],
+        [
+          890,
+          382,
+          52,
+          36
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_03201.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1024,
+        464
+      ],
+      "regions": [
+        [
+          456,
+          77,
+          128,
+          37
+        ],
+        [
+          456,
+          116,
+          256,
+          38
+        ],
+        [
+          458,
+          14,
+          252,
+          36
+        ],
+        [
+          458,
+          222,
+          256,
+          36
+        ],
+        [
+          482,
+          158,
+          52,
+          36
+        ],
+        [
+          482,
+          262,
+          52,
+          36
+        ],
+        [
+          482,
+          302,
+          52,
+          36
+        ],
+        [
+          482,
+          342,
+          52,
+          36
+        ],
+        [
+          482,
+          382,
+          52,
+          36
+        ],
+        [
+          545,
+          161,
+          334,
+          18
+        ],
+        [
+          545,
+          265,
+          334,
+          18
+        ],
+        [
+          545,
+          305,
+          334,
+          18
+        ],
+        [
+          545,
+          345,
+          334,
+          18
+        ],
+        [
+          545,
+          385,
+          334,
+          18
+        ],
+        [
+          584,
+          78,
+          128,
+          36
+        ],
+        [
+          711,
+          116,
+          256,
+          38
+        ],
+        [
+          712,
+          78,
+          128,
+          37
+        ],
+        [
+          714,
+          14,
+          252,
+          36
+        ],
+        [
+          714,
+          222,
+          252,
+          36
+        ],
+        [
+          840,
+          78,
+          128,
+          36
+        ],
+        [
+          890,
+          158,
+          52,
+          36
+        ],
+        [
+          890,
+          262,
+          52,
+          36
+        ],
+        [
+          890,
+          302,
+          52,
+          36
+        ],
+        [
+          890,
+          342,
+          52,
+          36
+        ],
+        [
+          890,
+          382,
+          52,
+          36
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_03210.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1024,
+        464
+      ],
+      "regions": [
+        [
+          457,
+          301,
+          253,
+          37
+        ],
+        [
+          458,
+          14,
+          252,
+          36
+        ],
+        [
+          458,
+          54,
+          164,
+          36
+        ],
+        [
+          458,
+          342,
+          252,
+          36
+        ],
+        [
+          482,
+          118,
+          52,
+          36
+        ],
+        [
+          482,
+          158,
+          52,
+          36
+        ],
+        [
+          482,
+          198,
+          52,
+          36
+        ],
+        [
+          482,
+          238,
+          52,
+          36
+        ],
+        [
+          545,
+          121,
+          334,
+          18
+        ],
+        [
+          545,
+          161,
+          334,
+          18
+        ],
+        [
+          545,
+          201,
+          334,
+          18
+        ],
+        [
+          545,
+          241,
+          334,
+          18
+        ],
+        [
+          630,
+          54,
+          164,
+          36
+        ],
+        [
+          714,
+          14,
+          252,
+          36
+        ],
+        [
+          714,
+          302,
+          252,
+          36
+        ],
+        [
+          714,
+          342,
+          252,
+          36
+        ],
+        [
+          802,
+          54,
+          164,
+          36
+        ],
+        [
+          890,
+          118,
+          52,
+          36
+        ],
+        [
+          890,
+          158,
+          52,
+          36
+        ],
+        [
+          890,
+          198,
+          52,
+          36
+        ],
+        [
+          890,
+          238,
+          52,
+          36
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_03211.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1024,
+        464
+      ],
+      "regions": [
+        [
+          457,
+          301,
+          253,
+          37
+        ],
+        [
+          458,
+          14,
+          252,
+          36
+        ],
+        [
+          458,
+          54,
+          164,
+          36
+        ],
+        [
+          458,
+          342,
+          252,
+          36
+        ],
+        [
+          482,
+          118,
+          52,
+          36
+        ],
+        [
+          482,
+          158,
+          52,
+          36
+        ],
+        [
+          482,
+          198,
+          52,
+          36
+        ],
+        [
+          482,
+          238,
+          52,
+          36
+        ],
+        [
+          545,
+          121,
+          334,
+          18
+        ],
+        [
+          545,
+          161,
+          334,
+          18
+        ],
+        [
+          545,
+          201,
+          334,
+          18
+        ],
+        [
+          545,
+          241,
+          334,
+          18
+        ],
+        [
+          630,
+          54,
+          164,
+          36
+        ],
+        [
+          714,
+          14,
+          252,
+          36
+        ],
+        [
+          714,
+          302,
+          252,
+          36
+        ],
+        [
+          714,
+          342,
+          252,
+          36
+        ],
+        [
+          802,
+          54,
+          164,
+          36
+        ],
+        [
+          890,
+          118,
+          52,
+          36
+        ],
+        [
+          890,
+          158,
+          52,
+          36
+        ],
+        [
+          890,
+          198,
+          52,
+          36
+        ],
+        [
+          890,
+          238,
+          52,
+          36
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_03220.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1024,
+        464
+      ],
+      "regions": [
+        [
+          456,
+          14,
+          256,
+          36
+        ],
+        [
+          712,
+          14,
+          256,
+          36
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_03221.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1024,
+        464
+      ],
+      "regions": [
+        [
+          456,
+          14,
+          256,
+          36
+        ],
+        [
+          712,
+          14,
+          256,
+          36
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_04000.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        40
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_04010.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        304,
+        168
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          304,
+          168
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_04010.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        304,
+        184
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          304,
+          184
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_04021.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        288,
+        40
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          288,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_04030.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        1024,
+        56
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1024,
+          56
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_04030.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        1040,
+        56
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1040,
+          56
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_04031.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        512,
+        1512
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          512,
+          24
+        ],
+        [
+          0,
+          24,
+          512,
+          24
+        ],
+        [
+          0,
+          48,
+          512,
+          24
+        ],
+        [
+          0,
+          72,
+          512,
+          24
+        ],
+        [
+          0,
+          96,
+          512,
+          24
+        ],
+        [
+          0,
+          120,
+          512,
+          24
+        ],
+        [
+          0,
+          144,
+          512,
+          24
+        ],
+        [
+          0,
+          168,
+          512,
+          24
+        ],
+        [
+          0,
+          192,
+          512,
+          24
+        ],
+        [
+          0,
+          216,
+          512,
+          24
+        ],
+        [
+          0,
+          240,
+          512,
+          24
+        ],
+        [
+          0,
+          264,
+          512,
+          24
+        ],
+        [
+          0,
+          288,
+          512,
+          24
+        ],
+        [
+          0,
+          312,
+          512,
+          24
+        ],
+        [
+          0,
+          336,
+          512,
+          24
+        ],
+        [
+          0,
+          360,
+          512,
+          24
+        ],
+        [
+          0,
+          384,
+          512,
+          24
+        ],
+        [
+          0,
+          408,
+          512,
+          24
+        ],
+        [
+          0,
+          432,
+          512,
+          24
+        ],
+        [
+          0,
+          456,
+          512,
+          24
+        ],
+        [
+          0,
+          480,
+          512,
+          24
+        ],
+        [
+          0,
+          504,
+          512,
+          24
+        ],
+        [
+          0,
+          528,
+          512,
+          24
+        ],
+        [
+          0,
+          552,
+          512,
+          24
+        ],
+        [
+          0,
+          576,
+          512,
+          24
+        ],
+        [
+          0,
+          600,
+          512,
+          24
+        ],
+        [
+          0,
+          624,
+          512,
+          24
+        ],
+        [
+          0,
+          648,
+          512,
+          24
+        ],
+        [
+          0,
+          672,
+          512,
+          24
+        ],
+        [
+          0,
+          696,
+          512,
+          24
+        ],
+        [
+          0,
+          720,
+          512,
+          24
+        ],
+        [
+          0,
+          744,
+          512,
+          24
+        ],
+        [
+          0,
+          768,
+          512,
+          24
+        ],
+        [
+          0,
+          792,
+          512,
+          24
+        ],
+        [
+          0,
+          816,
+          512,
+          24
+        ],
+        [
+          0,
+          840,
+          512,
+          24
+        ],
+        [
+          0,
+          864,
+          512,
+          24
+        ],
+        [
+          0,
+          888,
+          512,
+          24
+        ],
+        [
+          0,
+          912,
+          512,
+          24
+        ],
+        [
+          0,
+          936,
+          512,
+          24
+        ],
+        [
+          0,
+          960,
+          512,
+          24
+        ],
+        [
+          0,
+          984,
+          512,
+          24
+        ],
+        [
+          0,
+          1008,
+          512,
+          24
+        ],
+        [
+          0,
+          1032,
+          512,
+          24
+        ],
+        [
+          0,
+          1056,
+          512,
+          24
+        ],
+        [
+          0,
+          1080,
+          512,
+          24
+        ],
+        [
+          0,
+          1104,
+          512,
+          24
+        ],
+        [
+          0,
+          1128,
+          512,
+          24
+        ],
+        [
+          0,
+          1152,
+          512,
+          24
+        ],
+        [
+          0,
+          1176,
+          512,
+          24
+        ],
+        [
+          0,
+          1200,
+          512,
+          24
+        ],
+        [
+          0,
+          1224,
+          512,
+          24
+        ],
+        [
+          0,
+          1248,
+          512,
+          24
+        ],
+        [
+          0,
+          1272,
+          512,
+          24
+        ],
+        [
+          0,
+          1296,
+          512,
+          24
+        ],
+        [
+          0,
+          1320,
+          512,
+          24
+        ],
+        [
+          0,
+          1344,
+          512,
+          24
+        ],
+        [
+          0,
+          1368,
+          512,
+          24
+        ],
+        [
+          0,
+          1392,
+          512,
+          24
+        ],
+        [
+          0,
+          1416,
+          512,
+          24
+        ],
+        [
+          0,
+          1440,
+          512,
+          24
+        ],
+        [
+          0,
+          1464,
+          512,
+          24
+        ],
+        [
+          0,
+          1488,
+          512,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_04100.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        400,
+        128
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          400,
+          32
+        ],
+        [
+          0,
+          32,
+          400,
+          32
+        ],
+        [
+          0,
+          64,
+          400,
+          32
+        ],
+        [
+          0,
+          96,
+          400,
+          32
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_04101.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        344,
+        576
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          324,
+          24
+        ],
+        [
+          0,
+          0,
+          344,
+          24
+        ],
+        [
+          0,
+          24,
+          344,
+          24
+        ],
+        [
+          0,
+          48,
+          344,
+          24
+        ],
+        [
+          0,
+          72,
+          344,
+          24
+        ],
+        [
+          0,
+          96,
+          344,
+          24
+        ],
+        [
+          0,
+          120,
+          344,
+          24
+        ],
+        [
+          0,
+          144,
+          344,
+          24
+        ],
+        [
+          0,
+          168,
+          344,
+          24
+        ],
+        [
+          0,
+          192,
+          344,
+          24
+        ],
+        [
+          0,
+          216,
+          344,
+          24
+        ],
+        [
+          0,
+          240,
+          344,
+          24
+        ],
+        [
+          0,
+          264,
+          344,
+          24
+        ],
+        [
+          0,
+          288,
+          344,
+          24
+        ],
+        [
+          0,
+          312,
+          344,
+          24
+        ],
+        [
+          0,
+          336,
+          344,
+          24
+        ],
+        [
+          0,
+          360,
+          344,
+          24
+        ],
+        [
+          0,
+          384,
+          344,
+          24
+        ],
+        [
+          0,
+          408,
+          344,
+          24
+        ],
+        [
+          0,
+          432,
+          344,
+          24
+        ],
+        [
+          0,
+          456,
+          344,
+          24
+        ],
+        [
+          0,
+          480,
+          344,
+          24
+        ],
+        [
+          0,
+          504,
+          344,
+          24
+        ],
+        [
+          0,
+          528,
+          344,
+          24
+        ],
+        [
+          0,
+          552,
+          344,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_04101.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        344,
+        1512
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          324,
+          24
+        ],
+        [
+          0,
+          0,
+          344,
+          24
+        ],
+        [
+          0,
+          24,
+          344,
+          24
+        ],
+        [
+          0,
+          48,
+          344,
+          24
+        ],
+        [
+          0,
+          72,
+          344,
+          24
+        ],
+        [
+          0,
+          96,
+          344,
+          24
+        ],
+        [
+          0,
+          120,
+          344,
+          24
+        ],
+        [
+          0,
+          144,
+          344,
+          24
+        ],
+        [
+          0,
+          168,
+          344,
+          24
+        ],
+        [
+          0,
+          192,
+          344,
+          24
+        ],
+        [
+          0,
+          216,
+          344,
+          24
+        ],
+        [
+          0,
+          240,
+          344,
+          24
+        ],
+        [
+          0,
+          264,
+          344,
+          24
+        ],
+        [
+          0,
+          288,
+          344,
+          24
+        ],
+        [
+          0,
+          312,
+          344,
+          24
+        ],
+        [
+          0,
+          336,
+          344,
+          24
+        ],
+        [
+          0,
+          360,
+          344,
+          24
+        ],
+        [
+          0,
+          384,
+          344,
+          24
+        ],
+        [
+          0,
+          408,
+          344,
+          24
+        ],
+        [
+          0,
+          432,
+          344,
+          24
+        ],
+        [
+          0,
+          456,
+          344,
+          24
+        ],
+        [
+          0,
+          480,
+          344,
+          24
+        ],
+        [
+          0,
+          504,
+          344,
+          24
+        ],
+        [
+          0,
+          528,
+          344,
+          24
+        ],
+        [
+          0,
+          552,
+          344,
+          24
+        ],
+        [
+          0,
+          576,
+          344,
+          24
+        ],
+        [
+          0,
+          600,
+          344,
+          24
+        ],
+        [
+          0,
+          624,
+          344,
+          24
+        ],
+        [
+          0,
+          648,
+          344,
+          24
+        ],
+        [
+          0,
+          672,
+          344,
+          24
+        ],
+        [
+          0,
+          696,
+          344,
+          24
+        ],
+        [
+          0,
+          720,
+          344,
+          24
+        ],
+        [
+          0,
+          744,
+          344,
+          24
+        ],
+        [
+          0,
+          768,
+          344,
+          24
+        ],
+        [
+          0,
+          792,
+          344,
+          24
+        ],
+        [
+          0,
+          816,
+          344,
+          24
+        ],
+        [
+          0,
+          840,
+          344,
+          24
+        ],
+        [
+          0,
+          864,
+          344,
+          24
+        ],
+        [
+          0,
+          888,
+          344,
+          24
+        ],
+        [
+          0,
+          912,
+          344,
+          24
+        ],
+        [
+          0,
+          936,
+          344,
+          24
+        ],
+        [
+          0,
+          960,
+          344,
+          24
+        ],
+        [
+          0,
+          984,
+          344,
+          24
+        ],
+        [
+          0,
+          1008,
+          344,
+          24
+        ],
+        [
+          0,
+          1032,
+          344,
+          24
+        ],
+        [
+          0,
+          1056,
+          344,
+          24
+        ],
+        [
+          0,
+          1080,
+          344,
+          24
+        ],
+        [
+          0,
+          1104,
+          344,
+          24
+        ],
+        [
+          0,
+          1128,
+          344,
+          24
+        ],
+        [
+          0,
+          1152,
+          344,
+          24
+        ],
+        [
+          0,
+          1176,
+          344,
+          24
+        ],
+        [
+          0,
+          1200,
+          344,
+          24
+        ],
+        [
+          0,
+          1224,
+          344,
+          24
+        ],
+        [
+          0,
+          1248,
+          344,
+          24
+        ],
+        [
+          0,
+          1272,
+          344,
+          24
+        ],
+        [
+          0,
+          1296,
+          344,
+          24
+        ],
+        [
+          0,
+          1320,
+          344,
+          24
+        ],
+        [
+          0,
+          1344,
+          344,
+          24
+        ],
+        [
+          0,
+          1368,
+          344,
+          24
+        ],
+        [
+          0,
+          1392,
+          344,
+          24
+        ],
+        [
+          0,
+          1416,
+          344,
+          24
+        ],
+        [
+          0,
+          1440,
+          344,
+          24
+        ],
+        [
+          0,
+          1464,
+          344,
+          24
+        ],
+        [
+          0,
+          1488,
+          344,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_05000.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        36
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          36
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_05010.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        304,
+        184
+      ],
+      "regions": [
+        [
+          0,
+          16,
+          304,
+          168
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_05011.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        304,
+        184
+      ],
+      "regions": [
+        [
+          0,
+          16,
+          304,
+          168
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_05012.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        304,
+        184
+      ],
+      "regions": [
+        [
+          0,
+          16,
+          304,
+          168
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_05020.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        144,
+        128
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          48,
+          64
+        ],
+        [
+          0,
+          64,
+          48,
+          64
+        ],
+        [
+          48,
+          0,
+          48,
+          64
+        ],
+        [
+          48,
+          64,
+          48,
+          64
+        ],
+        [
+          96,
+          0,
+          48,
+          64
+        ],
+        [
+          96,
+          64,
+          48,
+          64
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_05021.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        288,
+        40
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          288,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_05100.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        272,
+        160
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          272,
+          160
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_05110.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        272,
+        160
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          272,
+          160
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_05200.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1000,
+        24
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1000,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_05201.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        840,
+        96
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          60,
+          32
+        ],
+        [
+          0,
+          0,
+          84,
+          32
+        ],
+        [
+          0,
+          32,
+          60,
+          32
+        ],
+        [
+          0,
+          32,
+          84,
+          32
+        ],
+        [
+          0,
+          64,
+          60,
+          32
+        ],
+        [
+          0,
+          64,
+          84,
+          32
+        ],
+        [
+          60,
+          0,
+          60,
+          32
+        ],
+        [
+          60,
+          32,
+          60,
+          32
+        ],
+        [
+          60,
+          64,
+          60,
+          32
+        ],
+        [
+          84,
+          0,
+          84,
+          32
+        ],
+        [
+          84,
+          32,
+          84,
+          32
+        ],
+        [
+          84,
+          64,
+          84,
+          32
+        ],
+        [
+          120,
+          0,
+          60,
+          32
+        ],
+        [
+          120,
+          32,
+          60,
+          32
+        ],
+        [
+          120,
+          64,
+          60,
+          32
+        ],
+        [
+          168,
+          0,
+          84,
+          32
+        ],
+        [
+          168,
+          32,
+          84,
+          32
+        ],
+        [
+          168,
+          64,
+          84,
+          32
+        ],
+        [
+          180,
+          0,
+          60,
+          32
+        ],
+        [
+          180,
+          32,
+          60,
+          32
+        ],
+        [
+          180,
+          64,
+          60,
+          32
+        ],
+        [
+          240,
+          0,
+          60,
+          32
+        ],
+        [
+          240,
+          32,
+          60,
+          32
+        ],
+        [
+          240,
+          64,
+          60,
+          32
+        ],
+        [
+          252,
+          0,
+          84,
+          32
+        ],
+        [
+          252,
+          32,
+          84,
+          32
+        ],
+        [
+          252,
+          64,
+          84,
+          32
+        ],
+        [
+          300,
+          0,
+          60,
+          32
+        ],
+        [
+          300,
+          32,
+          60,
+          32
+        ],
+        [
+          300,
+          64,
+          60,
+          32
+        ],
+        [
+          336,
+          0,
+          84,
+          32
+        ],
+        [
+          336,
+          32,
+          84,
+          32
+        ],
+        [
+          336,
+          64,
+          84,
+          32
+        ],
+        [
+          360,
+          0,
+          60,
+          32
+        ],
+        [
+          360,
+          32,
+          60,
+          32
+        ],
+        [
+          360,
+          64,
+          60,
+          32
+        ],
+        [
+          420,
+          0,
+          60,
+          32
+        ],
+        [
+          420,
+          0,
+          84,
+          32
+        ],
+        [
+          420,
+          32,
+          60,
+          32
+        ],
+        [
+          420,
+          32,
+          84,
+          32
+        ],
+        [
+          420,
+          64,
+          60,
+          32
+        ],
+        [
+          420,
+          64,
+          84,
+          32
+        ],
+        [
+          480,
+          0,
+          60,
+          32
+        ],
+        [
+          480,
+          32,
+          60,
+          32
+        ],
+        [
+          480,
+          64,
+          60,
+          32
+        ],
+        [
+          504,
+          0,
+          84,
+          32
+        ],
+        [
+          504,
+          32,
+          84,
+          32
+        ],
+        [
+          504,
+          64,
+          84,
+          32
+        ],
+        [
+          540,
+          0,
+          60,
+          32
+        ],
+        [
+          540,
+          32,
+          60,
+          32
+        ],
+        [
+          540,
+          64,
+          60,
+          32
+        ],
+        [
+          588,
+          0,
+          84,
+          32
+        ],
+        [
+          588,
+          32,
+          84,
+          32
+        ],
+        [
+          588,
+          64,
+          84,
+          32
+        ],
+        [
+          600,
+          0,
+          60,
+          32
+        ],
+        [
+          600,
+          32,
+          60,
+          32
+        ],
+        [
+          600,
+          64,
+          60,
+          32
+        ],
+        [
+          660,
+          0,
+          60,
+          32
+        ],
+        [
+          660,
+          32,
+          60,
+          32
+        ],
+        [
+          660,
+          64,
+          60,
+          32
+        ],
+        [
+          672,
+          0,
+          84,
+          32
+        ],
+        [
+          672,
+          32,
+          84,
+          32
+        ],
+        [
+          672,
+          64,
+          84,
+          32
+        ],
+        [
+          720,
+          0,
+          60,
+          32
+        ],
+        [
+          720,
+          32,
+          60,
+          32
+        ],
+        [
+          720,
+          64,
+          60,
+          32
+        ],
+        [
+          756,
+          0,
+          84,
+          32
+        ],
+        [
+          756,
+          32,
+          84,
+          32
+        ],
+        [
+          756,
+          64,
+          84,
+          32
+        ],
+        [
+          780,
+          0,
+          60,
+          32
+        ],
+        [
+          780,
+          32,
+          60,
+          32
+        ],
+        [
+          780,
+          64,
+          60,
+          32
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_05300.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        288,
+        24
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          288,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_05301.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        288,
+        384
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          288,
+          16
+        ],
+        [
+          0,
+          16,
+          288,
+          16
+        ],
+        [
+          0,
+          32,
+          288,
+          16
+        ],
+        [
+          0,
+          48,
+          288,
+          16
+        ],
+        [
+          0,
+          64,
+          288,
+          16
+        ],
+        [
+          0,
+          80,
+          288,
+          16
+        ],
+        [
+          0,
+          96,
+          288,
+          16
+        ],
+        [
+          0,
+          112,
+          288,
+          16
+        ],
+        [
+          0,
+          128,
+          288,
+          16
+        ],
+        [
+          0,
+          144,
+          288,
+          16
+        ],
+        [
+          0,
+          160,
+          288,
+          16
+        ],
+        [
+          0,
+          176,
+          288,
+          16
+        ],
+        [
+          0,
+          192,
+          288,
+          16
+        ],
+        [
+          0,
+          208,
+          288,
+          16
+        ],
+        [
+          0,
+          224,
+          288,
+          16
+        ],
+        [
+          0,
+          240,
+          288,
+          16
+        ],
+        [
+          0,
+          256,
+          288,
+          16
+        ],
+        [
+          0,
+          272,
+          288,
+          16
+        ],
+        [
+          0,
+          288,
+          288,
+          16
+        ],
+        [
+          0,
+          304,
+          288,
+          16
+        ],
+        [
+          0,
+          320,
+          288,
+          16
+        ],
+        [
+          0,
+          336,
+          288,
+          16
+        ],
+        [
+          0,
+          352,
+          288,
+          16
+        ],
+        [
+          0,
+          368,
+          288,
+          16
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_05900.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        272,
+        160
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          272,
+          160
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_05901.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        272,
+        160
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          272,
+          160
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_05902.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        272,
+        160
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          272,
+          160
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_05903.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        272,
+        160
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          272,
+          160
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_06000.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        36
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          36
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_06021.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        288,
+        40
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          288,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_07000.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        40
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_07020.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        160,
+        120
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          160,
+          40
+        ],
+        [
+          0,
+          40,
+          160,
+          40
+        ],
+        [
+          0,
+          80,
+          160,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "sys_07021.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        288,
+        40
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          288,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_07100.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          720
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_07200.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          720
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_07201.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          720
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_07202.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          720
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_07203.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          720
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_07204.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          720
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_09000.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        56
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          56
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "sys_09100.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        56,
+        72
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          56,
+          24
+        ],
+        [
+          0,
+          24,
+          56,
+          24
+        ],
+        [
+          0,
+          48,
+          56,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "t0000.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        1280,
+        856
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          1280,
+          856
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "t0010.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        752,
+        448
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          752,
+          448
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "t0011.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        752,
+        448
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          752,
+          448
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "t0020.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        264,
+        24
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          264,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "t0050.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        408,
+        24
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          408,
+          24
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "t0100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          320,
+          40
+        ],
+        [
+          0,
+          40,
+          320,
+          40
+        ],
+        [
+          0,
+          80,
+          320,
+          40
+        ],
+        [
+          0,
+          120,
+          320,
+          40
+        ],
+        [
+          0,
+          160,
+          320,
+          40
+        ],
+        [
+          0,
+          200,
+          320,
+          40
+        ],
+        [
+          0,
+          240,
+          320,
+          40
+        ],
+        [
+          0,
+          280,
+          320,
+          40
+        ],
+        [
+          0,
+          320,
+          320,
+          40
+        ],
+        [
+          0,
+          360,
+          320,
+          40
+        ],
+        [
+          0,
+          400,
+          320,
+          40
+        ],
+        [
+          0,
+          440,
+          320,
+          40
+        ],
+        [
+          0,
+          480,
+          320,
+          40
+        ],
+        [
+          0,
+          520,
+          320,
+          40
+        ],
+        [
+          0,
+          560,
+          320,
+          40
+        ],
+        [
+          0,
+          600,
+          320,
+          40
+        ],
+        [
+          320,
+          0,
+          320,
+          40
+        ],
+        [
+          320,
+          40,
+          320,
+          40
+        ],
+        [
+          320,
+          80,
+          320,
+          40
+        ],
+        [
+          320,
+          120,
+          320,
+          40
+        ],
+        [
+          320,
+          160,
+          320,
+          40
+        ],
+        [
+          320,
+          200,
+          320,
+          40
+        ],
+        [
+          320,
+          240,
+          320,
+          40
+        ],
+        [
+          320,
+          280,
+          320,
+          40
+        ],
+        [
+          320,
+          320,
+          320,
+          40
+        ],
+        [
+          320,
+          360,
+          320,
+          40
+        ],
+        [
+          320,
+          400,
+          320,
+          40
+        ],
+        [
+          320,
+          440,
+          320,
+          40
+        ],
+        [
+          320,
+          480,
+          320,
+          40
+        ],
+        [
+          320,
+          520,
+          320,
+          40
+        ],
+        [
+          320,
+          560,
+          320,
+          40
+        ],
+        [
+          320,
+          600,
+          320,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "t0100.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        800,
+        1040
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          400,
+          40
+        ],
+        [
+          0,
+          40,
+          400,
+          40
+        ],
+        [
+          0,
+          80,
+          400,
+          40
+        ],
+        [
+          0,
+          120,
+          400,
+          40
+        ],
+        [
+          0,
+          160,
+          400,
+          40
+        ],
+        [
+          0,
+          200,
+          400,
+          40
+        ],
+        [
+          0,
+          240,
+          400,
+          40
+        ],
+        [
+          0,
+          280,
+          400,
+          40
+        ],
+        [
+          0,
+          320,
+          400,
+          40
+        ],
+        [
+          0,
+          360,
+          400,
+          40
+        ],
+        [
+          0,
+          400,
+          400,
+          40
+        ],
+        [
+          0,
+          440,
+          400,
+          40
+        ],
+        [
+          0,
+          480,
+          400,
+          40
+        ],
+        [
+          0,
+          520,
+          400,
+          40
+        ],
+        [
+          0,
+          560,
+          400,
+          40
+        ],
+        [
+          0,
+          600,
+          400,
+          40
+        ],
+        [
+          0,
+          640,
+          400,
+          40
+        ],
+        [
+          0,
+          680,
+          400,
+          40
+        ],
+        [
+          0,
+          720,
+          400,
+          40
+        ],
+        [
+          0,
+          760,
+          400,
+          40
+        ],
+        [
+          0,
+          800,
+          400,
+          40
+        ],
+        [
+          0,
+          840,
+          400,
+          40
+        ],
+        [
+          0,
+          880,
+          400,
+          40
+        ],
+        [
+          0,
+          920,
+          400,
+          40
+        ],
+        [
+          0,
+          960,
+          400,
+          40
+        ],
+        [
+          0,
+          1000,
+          400,
+          40
+        ],
+        [
+          400,
+          0,
+          400,
+          40
+        ],
+        [
+          400,
+          40,
+          400,
+          40
+        ],
+        [
+          400,
+          80,
+          400,
+          40
+        ],
+        [
+          400,
+          120,
+          400,
+          40
+        ],
+        [
+          400,
+          160,
+          400,
+          40
+        ],
+        [
+          400,
+          200,
+          400,
+          40
+        ],
+        [
+          400,
+          240,
+          400,
+          40
+        ],
+        [
+          400,
+          280,
+          400,
+          40
+        ],
+        [
+          400,
+          320,
+          400,
+          40
+        ],
+        [
+          400,
+          360,
+          400,
+          40
+        ],
+        [
+          400,
+          400,
+          400,
+          40
+        ],
+        [
+          400,
+          440,
+          400,
+          40
+        ],
+        [
+          400,
+          480,
+          400,
+          40
+        ],
+        [
+          400,
+          520,
+          400,
+          40
+        ],
+        [
+          400,
+          560,
+          400,
+          40
+        ],
+        [
+          400,
+          600,
+          400,
+          40
+        ],
+        [
+          400,
+          640,
+          400,
+          40
+        ],
+        [
+          400,
+          680,
+          400,
+          40
+        ],
+        [
+          400,
+          720,
+          400,
+          40
+        ],
+        [
+          400,
+          760,
+          400,
+          40
+        ],
+        [
+          400,
+          800,
+          400,
+          40
+        ],
+        [
+          400,
+          840,
+          400,
+          40
+        ],
+        [
+          400,
+          880,
+          400,
+          40
+        ],
+        [
+          400,
+          920,
+          400,
+          40
+        ],
+        [
+          400,
+          960,
+          400,
+          40
+        ],
+        [
+          400,
+          1000,
+          400,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "t0101.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        320,
+        80
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          320,
+          40
+        ],
+        [
+          0,
+          40,
+          320,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "t0200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        288,
+        320
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          288,
+          20
+        ],
+        [
+          0,
+          20,
+          288,
+          20
+        ],
+        [
+          0,
+          40,
+          288,
+          20
+        ],
+        [
+          0,
+          60,
+          288,
+          20
+        ],
+        [
+          0,
+          80,
+          288,
+          20
+        ],
+        [
+          0,
+          100,
+          288,
+          20
+        ],
+        [
+          0,
+          120,
+          288,
+          20
+        ],
+        [
+          0,
+          140,
+          288,
+          20
+        ],
+        [
+          0,
+          160,
+          288,
+          20
+        ],
+        [
+          0,
+          180,
+          288,
+          20
+        ],
+        [
+          0,
+          200,
+          288,
+          20
+        ],
+        [
+          0,
+          220,
+          288,
+          20
+        ],
+        [
+          0,
+          240,
+          288,
+          20
+        ],
+        [
+          0,
+          260,
+          288,
+          20
+        ],
+        [
+          0,
+          280,
+          288,
+          20
+        ],
+        [
+          0,
+          300,
+          288,
+          20
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "t0200.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        288,
+        520
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          288,
+          20
+        ],
+        [
+          0,
+          20,
+          288,
+          20
+        ],
+        [
+          0,
+          40,
+          288,
+          20
+        ],
+        [
+          0,
+          60,
+          288,
+          20
+        ],
+        [
+          0,
+          80,
+          288,
+          20
+        ],
+        [
+          0,
+          100,
+          288,
+          20
+        ],
+        [
+          0,
+          120,
+          288,
+          20
+        ],
+        [
+          0,
+          140,
+          288,
+          20
+        ],
+        [
+          0,
+          160,
+          288,
+          20
+        ],
+        [
+          0,
+          180,
+          288,
+          20
+        ],
+        [
+          0,
+          200,
+          288,
+          20
+        ],
+        [
+          0,
+          220,
+          288,
+          20
+        ],
+        [
+          0,
+          240,
+          288,
+          20
+        ],
+        [
+          0,
+          260,
+          288,
+          20
+        ],
+        [
+          0,
+          280,
+          288,
+          20
+        ],
+        [
+          0,
+          300,
+          288,
+          20
+        ],
+        [
+          0,
+          320,
+          288,
+          20
+        ],
+        [
+          0,
+          340,
+          288,
+          20
+        ],
+        [
+          0,
+          360,
+          288,
+          20
+        ],
+        [
+          0,
+          380,
+          288,
+          20
+        ],
+        [
+          0,
+          400,
+          288,
+          20
+        ],
+        [
+          0,
+          420,
+          288,
+          20
+        ],
+        [
+          0,
+          440,
+          288,
+          20
+        ],
+        [
+          0,
+          460,
+          288,
+          20
+        ],
+        [
+          0,
+          480,
+          288,
+          20
+        ],
+        [
+          0,
+          500,
+          288,
+          20
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "t0201.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        288,
+        160
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          288,
+          40
+        ],
+        [
+          0,
+          40,
+          288,
+          40
+        ],
+        [
+          0,
+          80,
+          288,
+          40
+        ],
+        [
+          0,
+          120,
+          288,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "t0201.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        288,
+        200
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          288,
+          40
+        ],
+        [
+          0,
+          40,
+          288,
+          40
+        ],
+        [
+          0,
+          80,
+          288,
+          40
+        ],
+        [
+          0,
+          120,
+          288,
+          40
+        ],
+        [
+          0,
+          160,
+          288,
+          40
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    },
+    {
+      "name": "tv000000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv100100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv100200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv100300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv100400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv100500.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv100600.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv100700.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv100800.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv101000.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv101100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv101200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv101300.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv101400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv101500.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv101600.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv101700.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv101800.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv101900.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv102000.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv102200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv102300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv102400.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv102500.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv102600.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv102700.tga",
+      "components": [
+        "base",
+        "special"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv103200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv103300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200201.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200302.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200500.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200501.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200600.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200700.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200800.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200801.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv200900.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv201000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv201101.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv201200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv201300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv201400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv201500.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv201600.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv201700.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv201800.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv201900.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv202000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv202100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv202200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv202300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv202400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv202500.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv202600.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv202700.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv202800.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv202900.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv203000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv203100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv203200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv203300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv203400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv203500.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv203600.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv203700.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv203800.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv203900.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv204000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv204100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv204200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv204300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv204400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv204500.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv204600.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv204700.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv204800.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv204900.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv205000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv205100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv205200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv205300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv205400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv205500.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv205600.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv205700.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv205800.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv205900.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv206000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv206100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv206200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv206300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv206400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv206500.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv206600.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv206700.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv206900.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv207000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv207003.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv207100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv207200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv207300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv207400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv207600.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv208000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv208100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv208200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv208300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv208400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv208500.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv208600.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv208700.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv208800.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv208900.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv209000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv209100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv209200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv209300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv209400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv209500.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv209700.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv209701.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv209702.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv209800.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv209900.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv210000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv210100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv210200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv210300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv210301.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv210400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv210401.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv210500.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv210600.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv210700.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv210800.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv210900.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv211000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv211100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv211200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv211300.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv211400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv220000.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv220100.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv220200.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv220400.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv220500.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "tv220600.tga",
+      "components": [
+        "base"
+      ],
+      "size": [
+        256,
+        144
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          256,
+          144
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "thumbnail"
+    },
+    {
+      "name": "vd01.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        384,
+        376
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          384,
+          376
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "vd02.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        384,
+        376
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          384,
+          376
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "vd03.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        384,
+        376
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          384,
+          376
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "vd04.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        384,
+        376
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          384,
+          376
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "vd05.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        384,
+        376
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          384,
+          376
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "vd06.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        384,
+        376
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          384,
+          376
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "image"
+    },
+    {
+      "name": "vd_title.tga",
+      "components": [
+        "special"
+      ],
+      "size": [
+        384,
+        192
+      ],
+      "regions": [
+        [
+          0,
+          0,
+          384,
+          32
+        ],
+        [
+          0,
+          32,
+          384,
+          32
+        ],
+        [
+          0,
+          64,
+          384,
+          32
+        ],
+        [
+          0,
+          96,
+          384,
+          32
+        ],
+        [
+          0,
+          128,
+          384,
+          32
+        ],
+        [
+          0,
+          160,
+          384,
+          32
+        ]
+      ],
+      "allow_runtime_crop": true,
+      "kind": "atlas"
+    }
+  ]
+}

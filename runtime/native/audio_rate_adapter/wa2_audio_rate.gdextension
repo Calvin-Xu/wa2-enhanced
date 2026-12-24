@@ -1,0 +1,6 @@
+[configuration]
+entry_symbol = "wa2_intro_loop_rate_init"
+compatibility_minimum = "4.5"
+
+[libraries]
+macos.arm64 = "res://addons/wa2_audio_rate/libwa2_intro_loop_rate.dylib"

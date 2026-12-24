@@ -1,0 +1,111 @@
+{
+  "schema": "wa2.upscaler-candidates.v1",
+  "status": "Lanczos is the non-neural default. Only runtime-eligible models are selectable.",
+  "models": {
+    "lanczos": {
+      "role": "Non-neural reference",
+      "native_scale": 2
+    },
+    "realcugan-conservative": {
+      "filename": "up2x-latest-conservative.pth",
+      "url": "https://github.com/bilibili/ailab/releases/download/Real-CUGAN/updated_weights.zip",
+      "archive_member_suffix": "/up2x-latest-conservative.pth",
+      "native_scale": 2,
+      "architecture": "Real-CUGAN SE / cascaded U-Net",
+      "source": "https://github.com/bilibili/ailab/blob/main/Real-CUGAN/README_EN.md",
+      "code_license": "MIT",
+      "weight_license": "No separately verified weight-specific statement; retain upstream notices",
+      "notes": "Original non-Pro checkpoint archive. Do not call this Pro. Conservative is preservation-oriented; exact archive member must be measured.",
+      "runtime_eligible": false
+    },
+    "apisr-2x": {
+      "runtime_eligible": false,
+      "filename": "2x_APISR_RRDB_GAN_generator.pth",
+      "url": "https://github.com/Kiteretsu77/APISR/releases/download/v0.1.0/2x_APISR_RRDB_GAN_generator.pth",
+      "native_scale": 2,
+      "architecture": "RRDB, six blocks",
+      "source": "https://github.com/Kiteretsu77/APISR/blob/main/docs/model_zoo.md",
+      "code_license": "GPL-3.0",
+      "weight_license": "No separately verified weight-specific statement; retain upstream notices",
+      "notes": "Official inference is CUDA-oriented; Spandrel/MPS execution requires measurement. Degraded anime training is not a matched clean-VN-art domain."
+    },
+    "illustrationjanai-v1": {
+      "filename": "4x_IllustrationJaNai_V1_DAT2_190k.pth",
+      "url": "https://github.com/the-database/MangaJaNai/releases/download/1.0.0/IllustrationJaNai_V1_ModelsOnly.zip",
+      "archive_member_suffix": "/4x_IllustrationJaNai_V1_DAT2_190k.pth",
+      "native_scale": 4,
+      "architecture": "DAT2",
+      "source": "https://openmodeldb.info/models/4x-IllustrationJaNai-V1-DAT2",
+      "weight_license": "CC-BY-NC-SA-4.0",
+      "license_source": "https://raw.githubusercontent.com/the-database/MangaJaNai/1.0.0/LICENSE",
+      "notes": "Use versioned V1 license; current main license differs. Compare at common 2x output after explicit Lanczos reduction."
+    },
+    "ultrasharp-v2": {
+      "filename": "4x-UltraSharpV2.safetensors",
+      "url": "https://huggingface.co/Kim2091/UltraSharpV2/resolve/main/4x-UltraSharpV2.safetensors",
+      "sha256": "2b5db674aa8f3864a696dccd1d07d7cc0500fbf220f35044cd30eee9a7f971a7",
+      "native_scale": 4,
+      "architecture": "DAT2",
+      "source": "https://huggingface.co/Kim2091/UltraSharpV2",
+      "weight_license": "CC-BY-NC-SA-4.0",
+      "notes": "Full V2 is DAT2; Lite is a distinct RealPLKSR checkpoint. Not original UltraSharp/RRDB."
+    },
+    "animesharp-v4": {
+      "filename": "2x-AnimeSharpV4_RCAN.safetensors",
+      "url": "https://github.com/Kim2091/Kim2091-Models/releases/download/2x-AnimeSharpV4/2x-AnimeSharpV4_RCAN.safetensors",
+      "native_scale": 2,
+      "architecture": "RCAN",
+      "source": "https://github.com/Kim2091/Kim2091-Models/releases/tag/2x-AnimeSharpV4",
+      "weight_license": "CC-BY-NC-SA-4.0",
+      "license_source": "https://raw.githubusercontent.com/Kim2091/Kim2091-Models/main/LICENSE.md",
+      "notes": "Full RCAN, not the distinct Fast RCAN-PixelUnshuffle model."
+    },
+    "animesharp-v4-fast": {
+      "filename": "2x-AnimeSharpV4_Fast_RCAN_PU.safetensors",
+      "url": "https://github.com/Kim2091/Kim2091-Models/releases/download/2x-AnimeSharpV4/2x-AnimeSharpV4_Fast_RCAN_PU.safetensors",
+      "native_scale": 2,
+      "architecture": "RCAN PixelUnshuffle",
+      "source": "https://openmodeldb.info/models/2x-AnimeSharpV4-Fast-RCAN-PU",
+      "author_source": "https://github.com/Kim2091/Kim2091-Models/releases/tag/2x-AnimeSharpV4",
+      "weight_license": "CC-BY-NC-SA-4.0",
+      "license_source": "https://github.com/Kim2091/Kim2091-Models/releases/tag/2x-AnimeSharpV4",
+      "notes": "Author estimates of sixfold PyTorch speed are not measurements on this Mac or clean visual novel art. Distinct checkpoint from full RCAN.",
+      "sha256": "b641c9eb10b43f26538177aa8f0fef8b9fc2a153afd1431d0a062a84c49ce6d0",
+      "sha256_source": "Observed authenticated acquisition; no upstream digest published"
+    },
+    "illustrationjanai-v1-esrgan": {
+      "filename": "4x_IllustrationJaNai_V1_ESRGAN_135k.pth",
+      "url": "https://github.com/the-database/MangaJaNai/releases/download/1.0.0/IllustrationJaNai_V1_ModelsOnly.zip",
+      "archive_member_suffix": "/4x_IllustrationJaNai_V1_ESRGAN_135k.pth",
+      "native_scale": 4,
+      "architecture": "ESRGAN RRDB 64nf 23nb",
+      "source": "https://openmodeldb.info/models/4x-IllustrationJaNai-V1-ESRGAN",
+      "author_source": "https://github.com/the-database/MangaJaNai/releases/tag/1.0.0",
+      "weight_license": "CC-BY-NC-SA-4.0",
+      "license_source": "https://raw.githubusercontent.com/the-database/MangaJaNai/1.0.0/LICENSE",
+      "notes": "Author describes balanced performance versus slower DAT2. Reuses authenticated retained V1 archive; 4x output reduced to common 2x.",
+      "sha256": "c67e76c4b5f0474d5116e5f3885202d1bee68187e1389f82bb90baace24152f8",
+      "sha256_source": "Observed authenticated acquisition; no upstream digest published"
+    },
+    "ultrasharp-v2-lite": {
+      "filename": "4x-UltraSharpV2_Lite.safetensors",
+      "url": "https://huggingface.co/Kim2091/UltraSharpV2/resolve/main/4x-UltraSharpV2_Lite.safetensors",
+      "sha256": "7a330ef6b7c632477d311ac03499c91c350e35c5986d4a6c295f0628cb871a09",
+      "native_scale": 4,
+      "architecture": "RealPLKSR",
+      "source": "https://huggingface.co/Kim2091/UltraSharpV2",
+      "weight_license": "CC-BY-NC-SA-4.0",
+      "license_source": "https://huggingface.co/Kim2091/UltraSharpV2",
+      "notes": "Distinct Lite RealPLKSR checkpoint; not DAT2. Hash matches author repository LFS object SHA."
+    }
+  },
+  "common_protocol": {
+    "device": "Apple MPS, explicit CPU alternative, no silent fallback",
+    "dtype": "float32",
+    "common_display_scale": 2,
+    "alpha": "Separate conventional resampling; inspect composites, not opaque RGB scores alone",
+    "text_and_movies": "Excluded",
+    "ground_truth": "No true high-resolution reference; half-Lanczos reconstruction is a surrogate only",
+    "selection": "Lanczos default. Compare neural families and faster variants on the same clean original assets; native quality judgment and speed both matter."
+  }
+}
