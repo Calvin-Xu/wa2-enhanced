@@ -16,6 +16,21 @@ An unofficial native runtime for the Japanese edition of **WHITE ALBUM2** on App
 
 The runtime also covers the digital novels, voice dramas, CG gallery, music room, and scene replay. Some original effects, timing, and route histories have only partial verification.
 
+## Fonts for high-resolution Japanese text
+
+**FOT-Seurat Pro M** is the closest match we found for the original Japanese dialogue. Enhanced renders glyphs from the outlines of two [Fontworks Seurat Pro (スーラ Pro)](https://lets.fontworks.co.jp/fonts/87) fonts while preserving the game's spacing, line breaks, and ruby placement.
+
+| Use | Font | OpenType filename |
+| --- | --- | --- |
+| Dialogue | FOT-Seurat Pro M | `FOT-SeuratPro-M.otf` |
+| Ruby (furigana) and most title menu labels | FOT-Seurat Pro DB | `FOT-SeuratPro-DB.otf` |
+
+**Why Pro?** We compared six weights against 81 fullwidth characters from the game's bitmap fonts, keeping a common origin and baseline. M gave the closest match for dialogue. Some kanji have different shapes in **Pro** and **ProN**. Of 154 kanji we compared, 146 were closer to Pro, six were closer to ProN, and two tied. We got the same result in the base game and Special Contents. DB gave the best fit for ruby, though the original ruby weight remains uncertain.
+
+**Setup on macOS.** Supply licensed copies of the fonts separately. The [renderer](runtime/godot/script/EnhancedVectorText.cs#L161-L206) checks `~/Library/Application Support/WA2 Native/enhanced/fonts/` first, then `~/Library/Fonts/`. Both tested files are version 1.200. The renderer checks the exact filenames and [SHA-256 hashes](runtime/godot/script/EnhancedGlyphStore.cs#L14-L17) and falls back to the original bitmap for unavailable glyphs.
+
+[Generating the full glyph cache offline](runtime/godot/script/EnhancedVectorText.cs#L591-L598) also requires `WA2NumericReconstruction.otf` in the app's fonts folder. This separate custom font supplies dates, slot numbers, and the dialogue brackets `『』`. None of the font files are included here.
+
 ## Try the source
 
 With the .NET 9 SDK installed, compile the C# library from the repository root.
