@@ -25,9 +25,9 @@ We’re highly confident the original game used these two [Fontworks Seurat Pro 
 | Dialogue | FOT-Seurat Pro M | `FOT-SeuratPro-M.otf` |
 | Ruby (furigana) and most title menu labels | FOT-Seurat Pro DB | `FOT-SeuratPro-DB.otf` |
 
-**Setup on macOS.** Supply licensed copies of the fonts separately. The [renderer](runtime/godot/script/EnhancedVectorText.cs#L161-L206) checks `~/Library/Application Support/WA2 Native/enhanced/fonts/` first, then `~/Library/Fonts/`. Both tested files are version 1.200. The renderer checks the exact filenames and [SHA-256 hashes](runtime/godot/script/EnhancedGlyphStore.cs#L14-L17) and falls back to the original bitmap for unavailable glyphs.
+**Setup on macOS.** Place licensed copies of both fonts in `~/Library/Application Support/WA2 Native/enhanced/fonts/` or `~/Library/Fonts/`.
 
-[Generating the full glyph cache offline](runtime/godot/script/EnhancedVectorText.cs#L591-L598) also requires `WA2NumericReconstruction.otf` in the app's fonts folder. This separate custom font supplies dates, slot numbers, and the dialogue brackets `『』`. None of the font files are included here.
+[Offline glyph generation](runtime/godot/script/EnhancedVectorText.cs#L591-L598) also requires `WA2NumericReconstruction.otf` in the app’s fonts folder. This custom font for dates, save slots, and `『』` uses modified Times Bold outlines and isn’t included.
 
 ## Try the source
 
